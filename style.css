@@ -31,25 +31,23 @@ body{
     justify-content: space-between;
     background: black;
     color: beige;
-    /* padding: 15px 30px; */
 }
 .navi div{
     font-size: 25px;
-    /* padding-top: 10px; */
     padding-left: 30px;
     font-weight: bolder;
     padding: 10px;
 }
 .navi div img{
-    /* padding-top: 10px; */
     border-radius: 20px;
-
+    margin-left: 30px;
 }
-
 .navi ul{
     list-style: none;
     display: flex;
     gap: 25px;
+    margin-top: 30px;
+    margin-right: 20px;
 }
 .navi ul li a{
     text-decoration: none;
@@ -58,13 +56,11 @@ body{
     font-weight: bold;
 }
 .navi a:hover{
-    background: orange;
-    border-radius: 20px;
-    padding: 10px;
+    text-decoration: underline;
 }
 header{
     background: url(travelblog3.avif) no-repeat;
-    height: 58vh;
+    height: 68vh;
     width: 100vw;
     text-align: center;
     box-sizing: border-box;
